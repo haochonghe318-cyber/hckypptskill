@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+.DS_Store
+Thumbs.db
+
+# Keep user material and generated outputs outside the published skill.
+*.pptx
+*.ppt
+*.pdf
+*.docx
+*.zip
+audit.json
+outputs/
+work/
