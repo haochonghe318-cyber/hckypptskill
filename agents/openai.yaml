@@ -1,0 +1,4 @@
+interface:
+  display_name: "hckypptskill"
+  short_description: "将论文、实验图片与合作成果组织成高密度红白学术路演，配合连贯转场"
+  default_prompt: "使用 $hckypptskill，根据我提供的材料制作兼具科研证据、产业合作价值与丝滑转场的学术PPT。"
